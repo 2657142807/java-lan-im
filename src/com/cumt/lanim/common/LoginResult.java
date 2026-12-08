@@ -1,0 +1,27 @@
+package com.cumt.lanim.common;
+
+/** 登录结果。 */
+public class LoginResult {
+
+    private final boolean success;
+    private final String message;
+    private final String username;
+
+    public LoginResult(boolean success, String message, String username) {
+        this.success = success;
+        this.message = message;
+        this.username = username;
+    }
+
+    public boolean isSuccess() {
+        return success;
+    }
+
+    public String getMessage() {
+        return message;
+    }
+
+    public String getUsername() {
+        return username;
+    }
+}
